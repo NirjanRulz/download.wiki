@@ -1,1 +1,1 @@
-http://ipv4.download.thinkbroadband.com/1GB.zip
+https://download.havoc-os.com/beryllium/Havoc-OS-v4.11-20211115-beryllium-Official-GApps.zip
